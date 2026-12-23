@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTIFY STUDIO | By Minakshi Sahu</title>
+<meta name="description" content="Discover beautiful nail art, nail extensions and press-on nails at Artify Studio by Minakshi Sahu.">
+<style>
+:root {
+  --cream: #fffaf5;
+  --rose: #b87978;
+  --dark: #392c2c;
+  --gold: #c9a27e;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--dark);
+}
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 15px #00000008;
+}
+.logo { color: var(--rose); font-size: 23px; letter-spacing: 3px; }
+.logo small { display: block; font-size: 10px; letter-spacing: 2px; text-align: center; color: var(--dark); }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+nav a { color: var(--dark); text-decoration: none; font-size: 14px; }
+.hero {
+  min-height: 570px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg,#fffaf5 35%,#fffaf5dd 65%,#fffaf555),
+  url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1400') center/cover;
+}
+.hero-content { max-width: 540px; }
+.eyebrow { color: var(--rose); letter-spacing: 4px; font-size: 12px; }
+h1 { font-size: clamp(42px,8vw,76px); line-height: 1.08; margin: 20px 0; font-weight: normal; }
+h1 span { color: var(--rose); }
+.hero p { line-height: 1.8; margin-bottom: 28px; }
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: var(--rose);
+  color: white;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-family: Arial,sans-serif;
+  font-size: 12px;
+  border: 1px solid var(--rose);
+  transition: .2s;
+}
+.btn:hover { background: var(--dark); border-color: var(--dark); }
+.btn-outline { background: transparent; color: var(--rose); margin-left: 8px; }
+section { padding: 75px 8%; text-align: center; }
+.section-tag { color: var(--rose); letter-spacing: 3px; font-size: 11px; }
+h2 { font-size: 38px; font-weight: normal; margin: 14px 0; }
+.sub { color: #806f6b; line-height: 1.8; max-width: 600px; margin: 0 auto 35px; }
+.about { background: #f6eae5; }
+.about p { max-width: 720px; margin: auto; line-height: 1.9; }
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+.service {
+  background: white;
+  padding: 30px 18px;
+  border: 1px solid #ead9d2;
+}
+.service .symbol { font-size: 30px; color: var(--rose); }
+.service h3 { margin: 15px 0 10px; font-size: 19px; font-weight: normal; }
+.service p { color: #806f6b; font-size: 14px; line-height: 1.7; }
+.shop { background: #f6eae5; }
+.shop-box {
+  max-width: 720px;
+  margin: 30px auto 0;
+  padding: 45px 20px;
+  background: #fffaf5;
+  border: 1px solid #e8d4ca;
+}
+.shop-box p { line-height: 1.8; margin: 15px auto 25px; }
+.contact p { line-height: 1.9; margin-bottom: 22px; }
+footer {
+  text-align: center;
+  background: var(--dark);
+  color: #f9e8df;
+  padding: 30px 15px;
+  line-height: 2;
+  font-size: 13px;
+}
+footer strong { color: #e4b9a9; letter-spacing: 2px; }
+@media(max-width:650px) {
+  header { flex-direction: column; gap: 15px; }
+  nav { justify-content: center; gap: 13px; }
+  .hero { min-height: 500px; padding: 65px 7%; background-position: 58% center; }
+  .hero-content { background: #fffaf5d9; padding: 20px; }
+  section { padding: 60px 6%; }
+  h2 { font-size: 32px; }
+  .btn-outline { margin: 10px 0 0; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    ARTIFY STUDIO
+    <small>BY MINAKSHI SAHU</small>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">BEAUTY IN EVERY DETAIL</div>
+    <h1>Where Art Meets <span>Elegance.</span></h1>
+    <p>Discover your style with beautiful nail art, elegant extensions and stunning press-on nails.</p>
+    <a class="btn" href="#services">EXPLORE SERVICES</a>
+    <a class="btn btn-outline" href="#shop">SHOP NOW</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-tag">OUR STORY</div>
+  <h2>Welcome to Artify Studio</h2>
+  <p>Artify Studio by Minakshi Sahu is a beauty brand created for people who love creativity and elegant nail designs. From everyday looks to special occasions, we bring art to your fingertips.</p>
+</section>
+
+<section id="services">
+  <div class="section-tag">WHAT WE OFFER</div>
+  <h2>Our Nail Services</h2>
+  <p class="sub">A little detail can make a beautiful difference. Explore our nail services.</p>
+
+  <div class="services">
+    <div class="service">
+      <div class="symbol">✧</div>
+      <h3>Nail Extensions</h3>
+      <p>Beautiful extensions for your preferred style.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">♡</div>
+      <h3>Gel Polish</h3>
+      <p>Elegant gel polish for a polished look.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">✿</div>
+      <h3>Acrylic Nails</h3>
+      <p>Creative acrylic nail designs.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">❀</div>
+      <h3>Nail Art & Designs</h3>
+      <p>Personalised designs for your style.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">◇</div>
+      <h3>French Nails</h3>
+      <p>A timeless and elegant nail look.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">♕</div>
+      <h3>Bridal Nail Art</h3>
+      <p>Special nail designs for special occasions.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">♡</div>
+      <h3>Press-on Nails</h3>
+      <p>Stylish ready-to-wear nail designs.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">✧</div>
+      <h3>Extensions Removal</h3>
+      <p>Professional nail extension removal service.</p>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="section-tag">DISCOVER YOUR STYLE</div>
+  <h2>Shop Press-on Nails</h2>
+  <div class="shop-box">
+    <h3>Find Your Perfect Set</h3>
+    <p>Explore our press-on nail designs and discover the collection on our official Meesho store.</p>
+    <a class="btn" href="https://www.meesho.com/ArtifyStudio26963?_ms=3.0.1" target="_blank" rel="noopener">SHOP ALL ON MEESHO ↗</a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-tag">GET IN TOUCH</div>
+  <h2>Let's Connect</h2>
+  <p>Want to book a nail service or ask a question?<br>Contact Minakshi on WhatsApp.</p>
+  <a class="btn" href="https://wa.me/917000351379" target="_blank" rel="noopener">BOOK ON WHATSAPP</a>
+</section>
+</main>
+
+<footer>
+  <strong>ARTIFY STUDIO</strong><br>
+  By Minakshi Sahu<br>
+  Where Art Meets Elegance.<br>
+  © 2026 Artify Studio. All Rights Reserved.
+</footer>
+
+</body>
+</html>
